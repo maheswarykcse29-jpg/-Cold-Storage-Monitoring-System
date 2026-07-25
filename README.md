@@ -44,8 +44,6 @@ Cold-Storage-Monitoring-System/
 - Download monitoring reports
 ## Screenshots
 Screenshots of the application are available in the **screenshots** folder.
-## Demo Video
-Add your demo video link here after uploading your recording.
 ## Author
 **Maheswary K**  
 BE Computer Science and Engineering  
